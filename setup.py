@@ -20,7 +20,7 @@ setup(
         'openai>=0.27.6',
         'tiktoken>=0.2,<0.6',
         'colorama>=0.4.6',
-        'cryptography>=40.0.2,<42.0.0',
+        'cryptography>=40.0.2,<47.0.0',
         'click>=8.1.3',
         'prompt-toolkit>=3.0.38',
         'yaspin>=2.3.0',
